@@ -1,0 +1,40 @@
+# Core
+streamlit>=1.35.0
+python-dotenv>=1.0.0
+
+# LangChain ecosystem
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-groq>=0.1.0
+langchain-pinecone>=0.1.0
+langchain-core>=0.2.0
+langchain-text-splitters>=0.2.0
+
+# Vector DB
+pinecone-client>=3.0.0
+
+# Embeddings — upgraded from MiniLM
+sentence-transformers>=2.7.0
+langchain-huggingface>=0.0.3
+
+# Cross-encoder reranking
+# (already included in sentence-transformers, but explicit for clarity)
+
+# BM25 hybrid search
+rank-bm25>=0.2.2
+
+# PDF processing
+pymupdf>=1.24.0         # fitz — for text + image extraction
+docx2txt>=0.8
+
+# Graph RAG
+networkx>=3.3
+matplotlib>=3.9.0
+pandas>=2.2.0
+
+# Audio
+groq>=0.9.0
+
+# Optional: real RAGAS library (heavier, but more accurate metrics)
+# ragas>=0.1.0
+# datasets>=2.20.0
